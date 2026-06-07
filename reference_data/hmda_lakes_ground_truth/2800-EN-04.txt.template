@@ -1,0 +1,45 @@
+# Ground truth for lake 2800/EN/04 - Pellavani Kunta
+# Transcribed from the SyNo PDF you uploaded.
+# Format: survey_number | extent (acres-guntas) | ownership
+# Use [UNCLEAR] in any field where the PDF is hard to read.
+
+lake_id: 2800/EN/04
+lake_name: Pellavani Kunta
+village: Dundigal
+mandal: Gandimaisamma Dundigal
+
+[FTL]
+331 | 0-10 | Patta land
+332 | 0-27 | Patta land
+333 | 0-10 | Patta land
+345 | 0-17 | Patta land
+346 | 1-09 | Patta land
+347/2 | 0-10 | Patta land
+
+# Note: These rows are from what I (Claude) could visually read in the PDF
+# you shared. You should verify them by re-reading the source PDF yourself
+# before using this as ground truth. If anything is wrong, edit it.
+# In particular, I wasn't 100% sure of every row so some may need correction.
+
+[BUFFER]
+326 | 5-38 | Govt Land (Ceiling)
+327 | 7-29 | Govt Land (Ceiling)
+356 | 0-06 | Patta land
+325 | 1-09 | Govt Land (Ceiling)
+324 | 0-30 | Govt Land (Ceiling)
+325 | 0-17 | Govt Land (Ceiling)
+324 | 0-07 | Patta land
+326 | 0-09 | Patta land
+325 | 0-09 | Patta land
+324 | 0-39 | Patta land
+327 | 0-17 | Patta land
+# The exact ordering/duplication of surveys between FTL and buffer needs
+# to match what's in the PDF. Re-verify.
+
+[ABSTRACT]
+ftl_total: 18-25
+ftl_govt: 15-26
+ftl_patta: 2-39
+buffer_total: 2-01
+buffer_govt: 1-25
+buffer_patta: 0-16

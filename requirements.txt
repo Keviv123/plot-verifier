@@ -1,0 +1,38 @@
+# ============================================================================
+# Plot Verifier dependencies
+# ============================================================================
+
+# Foundation (Phase 1 + 2a): stdlib only — sqlite3, json, pathlib all built in.
+# No packages needed for bootstrap.py or the foundation tests.
+
+# ----------------------------------------------------------------------------
+# Phase 2b: HMDA lakes master scraper
+# ----------------------------------------------------------------------------
+playwright>=1.40
+beautifulsoup4>=4.12
+lxml>=5.0
+
+# ----------------------------------------------------------------------------
+# Phase 2c: HMDA lakes detail scraper
+# ----------------------------------------------------------------------------
+requests>=2.31
+
+# ----------------------------------------------------------------------------
+# Phase 2d: SyNo PDF extraction pipeline
+# ----------------------------------------------------------------------------
+# PDF rendering (also needs poppler-utils at the OS level):
+#   sudo dnf install poppler-utils        # Bazzite / Fedora
+pdf2image>=1.16
+Pillow>=10.0
+
+# Vision backends — at least one of these:
+openai>=1.40        # for LM Studio (local Gemma 4)
+anthropic>=0.40     # for Anthropic Claude API fallback
+
+# ----------------------------------------------------------------------------
+# Future phases (documented, not needed yet)
+# ----------------------------------------------------------------------------
+# shapely>=2.0          # polygon geo operations
+# pyproj>=3.6           # coordinate transforms
+# jinja2>=3.1           # report templates
+# weasyprint>=60        # HTML→PDF

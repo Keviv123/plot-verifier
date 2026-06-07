@@ -1,0 +1,39 @@
+# Database files — contain client PII, never commit
+db/*.db
+db/*.db-wal
+db/*.db-shm
+
+# Generated outputs
+reports/*.pdf
+reports/*.html
+logs/
+
+# Reference geo data — large files, fetch locally
+reference_data/*.geojson
+reference_data/*.shp
+reference_data/*.dbf
+reference_data/*.shx
+reference_data/*.prj
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+env/
+
+# Playwright (for when scrapers come in)
+.playwright/
+playwright-report/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+.idea/
+*.swp
+*.swo
